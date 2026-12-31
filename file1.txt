@@ -1,1 +1,3 @@
-hello who are you
+we are learning linux commands
+this is maulik savaliya 
+learning git.
